@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>La Bellecería de Lilian — Reserva tu momento</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #faf7f2;          /* Fondo crema suave */
+      --ink: #2f2a26;         /* Tinta café suave */
+      --accent: #7aa195;      /* Verde salvia */
+      --accent-2: #d8a7b1;    /* Rosa polvo */
+      --button: #7aa195;
+      --button-ink: #ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: linear-gradient(160deg, #faf7f2 0%, #f7f3ee 50%, #f3efe9 100%);
+      color:var(--ink);
+      font-family: 'Montserrat', system-ui, -apple-system, sans-serif;
+      display:flex; align-items:center; justify-content:center;
+    }
+    .page{
+      width:100%; max-width:740px; padding:28px;
+    }
+    .card{
+      background: rgba(255,255,255,0.75);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      border:1px solid #efe9e2;
+      padding: 28px;
+      box-shadow: 0 12px 24px rgba(122,161,149,0.08);
+    }
+    header{
+      text-align:center; margin-bottom:18px;
+    }
+    .logo-mark{
+      width:64px; height:64px; margin: 0 auto 12px auto;
+    }
+    .logo-mark svg{display:block; width:100%; height:100%}
+    h1{
+      font-family: 'Playfair Display', serif;
+      font-weight:600; font-size: clamp(28px, 6vw, 40px);
+      margin:8px 0; color:#2f2a26;
+    }
+    .subtitle{
+      font-size: 16px; color:#4b4642;
+      max-width: 560px; margin: 0 auto 14px auto;
+      line-height:1.55;
+    }
+    .badge{
+      display:inline-block; padding:6px 12px;
+      border-radius:999px; font-size:13px; letter-spacing:.2px;
+      background: #eef6f3; color:#3c6f63; border:1px solid #d7e7e2;
+      margin-bottom:6px;
+    }
+    .cta{
+      margin: 18px auto 8px auto; text-align:center;
+    }
+    .btn{
+      display:inline-block; padding:16px 22px; border-radius:14px;
+      background: var(--button); color: var(--button-ink);
+      font-weight:600; letter-spacing:.2px; text-decoration:none;
+      box-shadow: 0 10px 22px rgba(122,161,149,0.20);
+      transition: transform .08s ease, box-shadow .2s ease, filter .2s ease;
+    }
+    .btn:hover{ transform: translateY(-2px); box-shadow: 0 14px 26px rgba(122,161,149,0.26); filter: brightness(1.02); }
+    .btn:active{ transform: translateY(0); }
+    .notes{
+      margin-top:12px; font-size:13px; color:#5b5652;
+    }
+    .grid{
+      display:grid; gap:16px; margin-top:22px;
+      grid-template-columns: 1fr; 
+    }
+    .pill{
+      padding:12px 14px; border:1px dashed #e7ddd5; border-radius:12px;
+      background: #fffdfb; color:#4b4642; font-size:14px;
+    }
+    footer{ text-align:center; margin-top:18px; font-size:12px; color:#766f68; }
+    @media (min-width: 640px){
+      .grid{ grid-template-columns: 1fr 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header>
+        <div class="logo-mark" aria-hidden="true">
+          <!-- Hoja botánica en SVG -->
+          <svg viewBox="0 0 64 64" fill="none">
+            <circle cx="32" cy="32" r="31" stroke="#d8a7b1" stroke-width="2" fill="#f9f5f2"/>
+            <path d="M20 38c8-2 16-12 18-22 4 8 2 20-6 26-4 3-8 4-12 3 0 0 0-5 0-7z" fill="#7aa195" opacity=".85"/>
+            <path d="M24 44c6-1 12-7 14-14" stroke="#7aa195" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <span class="badge">Providencia • Cerca de Metro Los Leones</span>
+        <h1>La Bellecería de Lilian</h1>
+        <p class="subtitle">Reserva tu ritual de belleza con enfoque botánico y delicado. Un espacio para sentir, respirar y cuidarte.</p>
+      </header>
+
+      <div class="cta">
+        <a class="btn" href="https://69f649d9ad9641ce88429c89bdaf5024.elf.site" target="_blank" rel="noopener">
+          ✨ Reserva tu momento de belleza ✨
+        </a>
+        <p class="notes">Al tocar, se abrirá nuestra agenda electrónica en una nueva pestaña.</p>
+      </div>
+
+      <div class="grid">
+        <div class="pill"><strong>Servicios:</strong> Lifting de pestañas, depilación terapéutica, rituales sensoriales.</div>
+        <div class="pill"><strong>Ubicación:</strong> Av. Nueva Providencia 2155, Providencia.</div>
+        <div class="pill"><strong>Horarios:</strong> Según agenda. Prioridad a reservas confirmadas.</div>
+        <div class="pill"><strong>Recomendación:</strong> Llegar 10 minutos antes para tu ritual.</div>
+      </div>
+
+      <footer>Con amor, cuidado y detalle. La Bellecería de Lilian.</footer>
+    </section>
+  </main>
+</body>
+</html>
